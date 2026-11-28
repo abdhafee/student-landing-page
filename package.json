@@ -1,10 +1,10 @@
-
 {
   "scripts": {
     "build": "node ./node_modules/@tailwindcss/cli/dist/index.mjs -i ./src/input.css -o ./src/output.css"
   },
   "dependencies": {
     "@tailwindcss/cli": "4.3.5",
+    "aos": "^2.3.4",
     "tailwindcss": "4.3.5"
   }
 }
